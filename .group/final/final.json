@@ -1,0 +1,27 @@
+{
+  "protocol_version": "0.1",
+  "group_id": "G-01",
+  "canonical_branch": "main",
+  "canonical_commit": "10e78a7f1a24ca7927e8cd79761193746b788a38",
+  "finalized_at": "2026-11-13T07:56:00Z",
+  "final_report_path": ".group/final/final_report.md",
+  "integrated_changes": [
+    "C-01",
+    "C-02"
+  ],
+  "contributors": [
+    "P01",
+    "P02"
+  ],
+  "validation": {
+    "automated_result": "pass",
+    "passed": 16,
+    "failed": 0,
+    "skipped": 0,
+    "test_evidence_event": "E-20261113T075349Z-P01-71b7"
+  },
+  "known_limitations": [
+    "Sequential merge integration only in v0.1",
+    "Standard library unittest discovery used"
+  ]
+}
