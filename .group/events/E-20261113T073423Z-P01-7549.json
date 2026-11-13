@@ -1,0 +1,26 @@
+{
+  "protocol_version": "0.1",
+  "event_id": "E-20261113T073423Z-P01-7549",
+  "event_type": "change_published",
+  "group_id": "G-01",
+  "person_id": "P01",
+  "created_at": "2026-11-13T07:34:23Z",
+  "related_events": [],
+  "change_id": "C-01",
+  "branch": "people/P01/sm-interface",
+  "commit": "3125e89",
+  "summary": "Add context parameter support to trigger and record last_context in StateMachine",
+  "files_changed": [
+    "src/state_machine.py",
+    "tests/test_state_machine.py"
+  ],
+  "interface_changes": [
+    "StateMachine.trigger accepts optional context: Optional[dict[str, Any]] = None",
+    "added last_context attribute"
+  ],
+  "tests_run": [
+    "python -m unittest discover tests"
+  ],
+  "known_issues": [],
+  "proposed_for_integration": true
+}
