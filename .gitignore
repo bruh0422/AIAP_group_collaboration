@@ -1,0 +1,22 @@
+# Group local directory (ignore contents but keep .gitkeep)
+.group/local/*
+!.group/local/.gitkeep
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+uv.lock
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
