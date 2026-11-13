@@ -1,0 +1,28 @@
+{
+  "protocol_version": "0.1",
+  "event_id": "E-20261113T074823Z-P02-9146",
+  "event_type": "change_published",
+  "group_id": "G-01",
+  "person_id": "P02",
+  "created_at": "2026-11-13T07:48:23Z",
+  "related_events": [],
+  "change_id": "C-02",
+  "branch": "people/P02/registration",
+  "commit": "9bc2b7e",
+  "summary": "Add power(base, exp) and seven exponentiation unit tests",
+  "files_changed": [
+    "src/calculator.py",
+    "tests/test_calculator.py",
+    ".group/events/E-20261113T074733Z-P02-48b9.json"
+  ],
+  "interface_changes": [
+    "Adds module-level power(base, exp) using Python exponentiation semantics",
+    "zero with negative exponent raises ZeroDivisionError",
+    "negative bases with fractional exponents may return complex values"
+  ],
+  "tests_run": [
+    "groupctl test-run: 15 passed, 0 failed, 0 skipped"
+  ],
+  "known_issues": [],
+  "proposed_for_integration": true
+}

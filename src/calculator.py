@@ -5,6 +5,14 @@ calculator module - Lightweight Expression and Step Calculator for State Machine
 from typing import List, Union
 
 
+def power(base: float, exp: float) -> Union[float, complex]:
+    """Return base raised to exp using Python's exponentiation semantics.
+
+    Zero raised to a negative exponent raises ZeroDivisionError.
+    """
+    return base ** exp
+
+
 class CalculatorError(Exception):
     """Raised for calculation errors like division by zero or invalid operators."""
     pass
