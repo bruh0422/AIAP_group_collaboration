@@ -1,0 +1,19 @@
+{
+  "protocol_version": "0.1",
+  "event_id": "E-20261113T075641Z-P01-7dce",
+  "event_type": "final_result",
+  "group_id": "G-01",
+  "person_id": "P01",
+  "created_at": "2026-11-13T07:56:41Z",
+  "related_events": [],
+  "canonical_commit": "10e78a7f1a24ca7927e8cd79761193746b788a38",
+  "final_report_path": ".group/final/final_report.md",
+  "test_evidence": [
+    "All unittest suites passing (100% pass rate: 16 passed, 0 failed)"
+  ],
+  "known_limitations": [
+    "Sequential merge integration only in v0.1"
+  ],
+  "initiated_by": "P01",
+  "summary": "Final group collaboration milestone finalized on main"
+}
