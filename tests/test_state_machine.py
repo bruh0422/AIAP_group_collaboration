@@ -40,6 +40,12 @@ class TestStateMachine(unittest.TestCase):
         self.sm.add_transition("draft", "submit_with_user", "pending", callback=on_submit)
         self.sm.trigger("submit_with_user", context={"user": "alice"})
         self.assertEqual(actions, ["alice"])
+        self.assertEqual(self.sm.last_context, {"user": "alice"})
+
+    def test_trigger_with_none_context(self):
+        self.sm.trigger("submit", context=None)
+        self.assertEqual(self.sm.current_state, "pending")
+        self.assertIsNone(self.sm.last_context)
 
     def test_reset(self):
         self.sm.trigger("submit")
