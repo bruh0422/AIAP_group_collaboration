@@ -1,0 +1,21 @@
+{
+  "protocol_version": "0.1",
+  "event_id": "E-20261113T075242Z-P01-49c5",
+  "event_type": "integration_result",
+  "group_id": "G-01",
+  "person_id": "P01",
+  "created_at": "2026-11-13T07:52:42Z",
+  "related_events": [],
+  "change_id": "C-02",
+  "target_branch": "main",
+  "result": "success",
+  "merge_commit": "1991348",
+  "conflicts": [],
+  "conflict_resolution_summary": null,
+  "verification": {
+    "build": "pass",
+    "tests": "pass",
+    "semantic_review": "pass"
+  },
+  "summary": "Successfully integrated C-02 (power function and tests) into main"
+}
